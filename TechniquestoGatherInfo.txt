@@ -1,0 +1,39 @@
+5 broad steps to follow in Ethical Hacking
+-> Footprint/ recon
+-> Scanning
+-> Gaining Access
+-> Maintaing Access
+-> Clearing Tracks 
+
+Footprinting or Reconnaissance is the first step to gather information about the target. It helps us to decide the path we need to follow during the hacking activity. 
+It's a method to gather info about the target, target computer system or a network to execute a cyber attack. Some useful info include:
+-> Domain Name
+-> IP Addresses
+-> Phone numbers
+-> Emails
+
+Let's say we want to hack a website, the footprinting will help us gather basic info about a website. It's best to look for the technology/language the website is using wether it's Php or ASP, the approach to continue would be different.
+If we don't do proper recon, we might end up shooting in the dark and end up nowhere. It's always good to have a plan, In wise words of taylor swift -If you fail to plan, you plan to fail.
+
+
+Some Online tools that might help to gather information about the target:
+-> Archive.org = It's a website with a collection of data about websites no longer in use. the sites are cloned into different servers and you can access it to gather data by just entering the domain.
+-> who.is = It's a website with WHOIS, a widely used internet protocol to query databases storing information about registered users of domain names, IP addresses, and autonomous systems. It helps you find owner contact details, registration dates, and nameserver information.
+-> Pipl.com = It's a website to gather all sorts of information about a person, essentially there digital footprint.
+-> Insecam.org =  All the cameras connected to the internet are available, we can ccess them, worl'd biggest dircetory of surveillance security cameras. 
+-> Exploit-db.com = 
+-> OnlineEmailtracer = It's a tool to track the sneder's identity. It analyses the email header and gives information about the sender's IP address, which is used to trace the sender, and follow the route taken by the email, the Email server, details of the service provider, that's the last bit. Further tracking can be done with the help of ISP and law enforcement agencies by looking at the mail logs of the ISP.
+
+
+Using Kali tools to gather information
+Nmap and Zenmap
+-> Nmap and zenm,ap are network scanning tools, nmap is CLI whereas Zenmap is GUI
+-> Nmap is a free utility tool fornetwork discovery and security auditing. It can also be used for network inventory, managing setvice upgrade schedules, monitoring hosts or service uptime.
+-> Detecting the OS = nmap -O is used to detect the OS type/version of the target host. eg:- nmap -O 10.0.2.15. IP is the IP of the target.
+-> Checking open ports = nmap -p 1-65535 -T4 10.0.2.15. This command is used to scan all TCP ports of the target IP to find open ports and what services are running on those ports. T4 is the speed of the scan that nmap has to run.
+-> Nmap stealth scan = nmap -sS -T4 10.0.2.15 a stealth scan or SYN is also known as a half-open scan, it doesn't complete the three-way handshake. A hacker sends a SYN packet to the target; if an SYN/ACK frame is received back, then i assumes that the target would complete the connection and the port is listening. If RST is received back, it assumes the port is closed or not active
+-> DNSenum.pl = dnsmap domain name - DNSenum.pl is a PERL script that works by performing multiple DNS queries and techniques to gather comprehensive information about a target domain, including A records, name servers, and MX records, and then using this information to discover additional subdomains through methods like brute-forcing and Google scraping. It also performs zone transfer attempts, reverse lookups on the discovered IP addresses, and WHOIS lookups on related network ranges. 
+
+Information gathering plays an important role in hacking. these tools can be used to gain info about the targer, whether it's a person or a system, enough info to plan an attack.
+
+
